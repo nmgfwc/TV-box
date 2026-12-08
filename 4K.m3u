@@ -27,3 +27,7 @@ https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 https://event.pull.hebtv.com:443/live/live101.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="卫视4K",河北卫视
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+
+# 国际4K
+#EXTINF:-1 tvg-name="FashionTV" group-title="国际4K",Fashion TV UHD
+https://fash2043.cloudycdn.services//slive/_definst_/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8
