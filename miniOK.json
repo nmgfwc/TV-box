@@ -14,6 +14,12 @@
       "playerType": 2,
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "bingcha/1.1 (mianfeifenxiang) "
+    },
+    {
+      "name": "4K直播",
+      "type": 0,
+      "playerType": 2,
+      "url": "https://raw.githubusercontent.com/nmgfwc/TV-box/main/4K.m3u"
     }
   ],
   "sites": [
